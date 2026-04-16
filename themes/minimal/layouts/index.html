@@ -1,0 +1,33 @@
+{{ define "main" }}
+<div class="profile">
+  <img src="https://s.gravatar.com/avatar/c4902bbbe3c205286ffe185c29d71e39?s=175" alt="{{ .Site.Title }}" />
+  <div class="socials">
+    <a href="https://twitter.com/albertoimpl" rel="me" target="_blank">Twitter</a>
+    <a href="https://mastodon.social/@Albertoimpl" rel="me" target="_blank">Mastodon</a>
+    <a href="https://ie.linkedin.com/in/albertocallejarios/en" rel="me" target="_blank">LinkedIn</a>
+    <a href="https://github.com/albertoimpl" rel="me" target="_blank">GitHub</a>
+    <a href="{{ .Site.BaseURL }}index.xml" target="_blank">RSS</a>
+  </div>
+</div>
+{{ $pages := where .Site.RegularPages "Section" "post" }}
+{{ $paginator := .Paginate $pages }}
+<ul class="post-list">
+  {{ range $paginator.Pages }}
+  <li>
+    <time>{{ .Date.Format "2006-01-02" }}</time>
+    <a href="{{ .Permalink }}">{{ .Title }}</a>
+  </li>
+  {{ end }}
+</ul>
+
+{{ if gt $paginator.TotalPages 1 }}
+<nav class="pagination">
+  {{ if $paginator.HasPrev }}
+  <a href="{{ $paginator.Prev.URL }}">← Newer</a>
+  {{ end }}
+  {{ if $paginator.HasNext }}
+  <a href="{{ $paginator.Next.URL }}">Older →</a>
+  {{ end }}
+</nav>
+{{ end }}
+{{ end }}

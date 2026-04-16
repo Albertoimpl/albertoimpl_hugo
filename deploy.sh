@@ -1,18 +1,14 @@
 #!/usr/bin/env bash
 
-if [ "$#" != 1 ];
-    then
-    echo "Usage deploy.sh \"Commit message\""
-    exit
-fi    
+if [ "$#" != 1 ]; then
+    echo "Usage: deploy.sh \"Commit message\""
+    exit 1
+fi
 
-echo "Deploying public folder..." 
+./build.sh
 
-echo "Generating theme with url" 
-hugo -b https://albertoimpl.com/ -t crisp
-
-echo "Copying public folder to the github.io one"
-cp -R public/  ../albertoimpl.github.io
+echo "Copying public/ to albertoimpl.github.io..."
+cp -R public/ ../albertoimpl.github.io
 
 pushd ../albertoimpl.github.io
     git add -A

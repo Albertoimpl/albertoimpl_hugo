@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ .Title }}{{ if ne .Title .Site.Title }} · {{ .Site.Title }}{{ end }}</title>
+
+  {{ if .Description }}
+  <meta name="description" content="{{ .Description }}" />
+  {{ else if .Site.Params.description }}
+  <meta name="description" content="{{ .Site.Params.description }}" />
+  {{ end }}
+
+  <meta property="og:title" content="{{ .Title }}{{ if ne .Title .Site.Title }} · {{ .Site.Title }}{{ end }}" />
+  <meta property="og:site_name" content="{{ .Site.Title }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  {{ if .IsPage }}
+  <meta property="og:type" content="article" />
+  <meta property="og:article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" | safeHTML }}" />
+  {{ else }}
+  <meta property="og:type" content="website" />
+  {{ end }}
+
+  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ .Site.BaseURL }}index.xml" />
+  <link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css?v=2" />
+</head>
+<body>
+  <header>
+    <h1><a href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a></h1>
+    <nav>
+      <a href="{{ .Site.BaseURL }}about/">About</a>
+      <a href="{{ .Site.BaseURL }}index.xml">RSS</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer>
+    <a href="{{ .Site.BaseURL }}index.xml">rss feed</a>
+  </footer>
+
+  {{ with .Site.Params.ga }}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ . }}');
+  </script>
+  {{ end }}
+</body>
+</html>

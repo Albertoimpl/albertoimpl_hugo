@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article>
+  <header class="post-header">
+    <h1>{{ .Title }}</h1>
+    <div class="post-meta">
+      {{ .Date.Format "2 January 2006" }}
+      {{ if .Params.tags }} &middot;
+        {{ range .Params.tags }}<a href="{{ $.Site.BaseURL }}tags/{{ . | urlize }}/">{{ . }}</a> {{ end }}
+      {{ end }}
+    </div>
+  </header>
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+  <div class="share">
+    Share:
+    <a href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Twitter</a>
+    <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ .Permalink | urlquery }}&title={{ .Title | urlquery }}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:?subject={{ .Title | urlquery }}&body={{ .Permalink | urlquery }}">Email</a>
+  </div>
+</article>
+{{ end }}
