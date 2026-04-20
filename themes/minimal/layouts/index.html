@@ -1,5 +1,23 @@
 {{ define "head" }}
   <link rel="preload" as="image" href="{{ .Site.BaseURL }}avatar.webp" type="image/webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alberto Ríos Calleja",
+    "url": "{{ .Site.BaseURL }}",
+    "image": "{{ .Site.BaseURL }}avatar.webp",
+    "jobTitle": "Principal Engineer",
+    "worksFor": { "@type": "Organization", "name": "Broadcom" },
+    "sameAs": [
+      "https://twitter.com/albertoimpl",
+      "https://github.com/albertoimpl",
+      "https://ie.linkedin.com/in/albertocallejarios/en",
+      "https://mastodon.social/@Albertoimpl"
+    ],
+    "description": "{{ .Site.Params.description }}"
+  }
+  </script>
 {{ end }}
 
 {{ define "main" }}

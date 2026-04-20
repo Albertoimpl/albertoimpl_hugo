@@ -1,11 +1,20 @@
 baseurl = "https://albertoimpl.com/"
 canonifyurls = true
 languageCode = "en-us"
-title = "AlbertoImpl"
+title = "albertoimpl"
 theme = "minimal"
 
 [params]
     description = "Alberto Ríos Calleja — software engineer writing about distributed systems and engineering practices."
+
+[outputFormats.llmstxt]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llmstxt"]
 
 [markup]
   [markup.goldmark.renderer]

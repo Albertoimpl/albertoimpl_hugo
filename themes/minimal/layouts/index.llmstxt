@@ -1,0 +1,12 @@
+# {{ .Site.Title }}
+
+> {{ .Site.Params.description }}
+
+## Blog Posts
+
+{{ range where .Site.RegularPages "Section" "post" }}- [{{ .Title }}]({{ .Permalink }}){{ with .Summary }}: {{ . | plainify | truncate 120 }}{{ end }}
+{{ end }}
+## Pages
+
+- [About]({{ .Site.BaseURL }}about/): Full bio, conference history, and contact info
+- [RSS Feed]({{ .Site.BaseURL }}index.xml): Subscribe to new posts
