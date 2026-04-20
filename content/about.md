@@ -5,23 +5,28 @@ title = "About"
 
 +++
 
-# Alberto C. R&iacute;os, Software guy
+# Alberto Ríos Calleja
 
-Software Engineer interested in building products people love in agile environments with a focus on high-quality tests.
+Software Engineer passionate about building products people love in agile teams with a strong focus on tests, automation, and security.
 
-I'm part of the Spring Engineering team at VMware after the Pivotal acquisition.
-We are a fully remote team building products and frameworks to help people adopt microservices architecture and improve the experience of Java and Spring in Cloud Foundry and Kubernetes by providing a secured product, highly available, and adding platform-specific features.
-We practice eXtreme Programming, Test Driven Development, Continuous integration, and delivery, follow some Site Reliability Engineering disciplines, and contribute and maintain several Open Source projects.
+Over the past decade, I've built products from concept to production that top companies around the world rely on, such as API gateways, configuration servers, and tools for automatic dependency upgrades. These products continue to run in production with regular security patches and dependency updates.
 
-Before I was working as an eXtreme Programming consultant on a variety of projects and products, including banking and booking systems, IoT platforms, and I was part of the Cloud Foundry Open Source team, one of the largest distributed teams that practised eXtreme Programming.
+I completed XCS229 Machine Learning at Stanford University as part of an AI Professional Program to expand my skills.
 
-Apart from the consulting experience, I have been the technical co-founder of a couple of companies:
-* Duel.fm where we tried to gamify the way music is discovered. We were awarded by the LaunchHouse accelerator program in Ohio.
-* ProHealth where we tried to help to secure and connect medical records. We are awarded by the Bolt accelerator program in M&aacute;laga, Spain, finalist of the Pasion>ie by the Instituto de Empresa, finalists of the Fundetec award, finalist of the AJE award by the Sevilla entrepreneurship association and we were chosen by the 100 paths to success by the Cajasol Institute.
+I'm part of the Spring Engineering team at Broadcom after the VMware and Pivotal acquisitions. We are a fully remote team building products and frameworks to help people build more resilient architectures by providing secure, highly available products with platform-specific features. We practice XP, TDD, CI/CD, follow SRE disciplines, and contribute to and maintain several OSS projects.
 
-Recently, I have been delivering online trainings in O'Reilly, and speaking at different major software conferences, such as the largest software conference in Europe, the largest Java conference in America, and online conferences with thousands of attendees.
+I have been an instructor at O'Reilly, reviewed books from Manning Publications, and have spoken at major conferences, such as the largest software conference in Europe and others with thousands of attendees.
 
-Drop me an email: albertoimpl AT gmail.com or find me on Twitter: @albertoimpl
+I have done 1:1 mentoring for underrepresented minorities to help them develop their skills and succeed in the industry.
+
+I worked as an XP consultant on a variety of projects and products, including banking and booking systems and IoT platforms, and was part of the Cloud Foundry OSS team, one of the largest distributed teams that practised eXtreme Programming.
+
+I was the technical co-founder of several startups:
+* **Duel.fm** — Gamified music discovery platform. Accepted into LaunchHouse accelerator (Ohio). Shut down after pivoting to an unsatisfactory product and facing strong competition.
+* **ProHealth** — Healthcare data security and interoperability platform. Accepted into Bolt accelerator, finalist in multiple startup competitions. Shut down due to customer acquisition challenges before reaching product-market fit.
+* **Loadness** — Performance analytics tools for competitive teams. Achieved profitability but failed to scale effectively.
+
+Drop me an email: albertoimpl AT gmail.com, find me on Twitter: @albertoimpl or on [GitHub](https://github.com/albertoimpl).
 
 
 ## Conferences, Blogs, Meetups and Online Trainings

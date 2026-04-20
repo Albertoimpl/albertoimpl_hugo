@@ -1,6 +1,13 @@
+{{ define "head" }}
+  <link rel="preload" as="image" href="{{ .Site.BaseURL }}avatar.webp" type="image/webp" />
+{{ end }}
+
 {{ define "main" }}
 <div class="profile">
-  <img src="https://s.gravatar.com/avatar/c4902bbbe3c205286ffe185c29d71e39?s=175" alt="{{ .Site.Title }}" />
+  <picture>
+    <source type="image/webp" srcset="{{ .Site.BaseURL }}avatar.webp" />
+    <img src="{{ .Site.BaseURL }}avatar.jpg" alt="{{ .Site.Title }}" width="56" height="56" />
+  </picture>
   <div class="socials">
     <a href="https://twitter.com/albertoimpl" rel="me" target="_blank">Twitter</a>
     <a href="https://mastodon.social/@Albertoimpl" rel="me" target="_blank">Mastodon</a>

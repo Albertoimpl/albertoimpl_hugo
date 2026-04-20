@@ -5,7 +5,7 @@ title = "AlbertoImpl"
 theme = "minimal"
 
 [params]
-    ga = "UA-70265538-1"
+    description = "Alberto Ríos Calleja — software engineer writing about distributed systems and engineering practices."
 
 [markup]
   [markup.goldmark.renderer]
