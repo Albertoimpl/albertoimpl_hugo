@@ -8,7 +8,8 @@ fi
 ./build.sh
 
 echo "Copying public/ to albertoimpl.github.io..."
-cp -R public/ ../albertoimpl.github.io
+find ../albertoimpl.github.io -mindepth 1 -not -path '*/.git*' -delete
+cp -R public/. ../albertoimpl.github.io
 
 pushd ../albertoimpl.github.io
     git add -A
