@@ -1,4 +1,24 @@
 {{ define "head" }}
+  {{ if or (eq .RelPermalink "/about/") (eq .RelPermalink "/working-with-alberto/") }}
+  {{ $person := dict
+    "@type" "Person"
+    "name" "Alberto Ríos Calleja"
+    "url" .Site.BaseURL
+    "image" (printf "%savatar.webp" .Site.BaseURL)
+    "jobTitle" "Principal Engineer"
+    "email" "albertoimpl@gmail.com"
+    "sameAs" (slice "https://twitter.com/albertoimpl" "https://github.com/albertoimpl" "https://ie.linkedin.com/in/albertocallejarios/en")
+    "description" .Site.Params.description
+  }}
+  {{ $profilePage := dict
+    "@context" "https://schema.org"
+    "@type" "ProfilePage"
+    "name" .Title
+    "url" .Permalink
+    "mainEntity" $person
+  }}
+  <script type="application/ld+json">{{ $profilePage | jsonify | safeJS }}</script>
+  {{ else }}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,6 +40,7 @@
     "description": "{{ . | plainify | safeJS }}"{{ end }}
   }
   </script>
+  {{ end }}
 {{ end }}
 
 {{ define "main" }}

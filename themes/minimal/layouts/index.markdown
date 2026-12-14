@@ -1,12 +1,19 @@
-# Alberto Ríos Calleja’s personal blog
+# Alberto Ríos Calleja
 
-I’m a Principal Engineer with more than 15 years of experience building software. I’ve designed, coded, and shipped secure API gateways, configuration servers, and tools for deterministic dependency and code upgrades, used by dozens of Fortune 500 companies. I’ve contributed extensively to open-source software, including Spring and Cloud Foundry, and built the secure, highly available enterprise products that helped the company make money with open source.
+{{ hugo.Data.home.intro }}
 
-- [Working with Alberto]({{ .Site.BaseURL }}working-with-alberto/)
-- [Know more about me]({{ .Site.BaseURL }}about/)
-- [RSS feed]({{ .Site.BaseURL }}index.xml)
+{{ hugo.Data.home.availability }}
 
-## Blog posts
-
-{{ range where .Site.RegularPages "Section" "post" }}- [{{ .Title }}]({{ .Permalink }})
+{{ range hugo.Data.home.profileLinks }}- [{{ .label }}]({{ $.Site.BaseURL }}{{ .url }})
 {{ end }}
+
+{{ range $index, $social := hugo.Data.home.socialLinks }}{{ if $index }} · {{ end }}[{{ $social.label }}]({{ $social.url }}){{ end }}
+
+## Recent posts
+
+{{ $pages := where .Site.RegularPages "Section" "post" }}
+{{ $paginator := .Paginate $pages }}
+{{ range $paginator.Pages }}- {{ .Date.Format "2006-01-02" }} [{{ .Title }}]({{ .Permalink }})
+{{ end }}
+
+{{ if gt $paginator.TotalPages 1 }}{{ if $paginator.HasPrev }}[← Newer]({{ $paginator.Prev.URL }}) {{ end }}{{ if $paginator.HasNext }}[Older →]({{ $paginator.Next.URL }}){{ end }}{{ end }}

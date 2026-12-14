@@ -15,10 +15,10 @@ theme = "minimal"
 
 [outputs]
   home = ["HTML", "RSS", "llmstxt", "MARKDOWN"]
-  page = ["HTML", "MARKDOWN"]
-  section = ["HTML", "RSS", "MARKDOWN"]
-  taxonomy = ["HTML", "RSS", "MARKDOWN"]
-  term = ["HTML", "RSS", "MARKDOWN"]
+  page = ["HTML"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
 
 [outputFormats.MARKDOWN]
   mediaType = "text/markdown"
