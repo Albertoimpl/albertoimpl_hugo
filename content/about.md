@@ -7,24 +7,26 @@ title = "About"
 
 # Alberto Ríos Calleja
 
-Software Engineer passionate about building products people love in agile teams with a strong focus on tests, automation, and security.
+Principal Engineer who designed, coded, and shipped secure products used by dozens of Fortune 500 companies: API gateways, configuration servers, and tools for deterministic dependency and code upgrades. With great care for tests, automation, and security.
 
-Over the past decade, I've built products from concept to production that top companies around the world rely on, such as API gateways, configuration servers, and tools for automatic dependency upgrades. These products continue to run in production with regular security patches and dependency updates.
+We took these products from idea to production. They have run there for several years, and they still run today, with regular security patches and dependency updates, including fixes for every vulnerability Claude Mythos found.
 
-I completed XCS229 Machine Learning at Stanford University as part of an AI Professional Program to expand my skills.
+I was part of the Spring Engineering team at Broadcom, after the Pivotal and VMware acquisitions. We were a fully remote team. We built products and frameworks that helped people create resilient architectures, with secure, highly available products and platform-specific features. We practiced XP, TDD, CI/CD and SRE. We actively contributed to many of the Spring portfolio OSS projects.
 
-I'm part of the Spring Engineering team at Broadcom after the VMware and Pivotal acquisitions. We are a fully remote team building products and frameworks to help people build more resilient architectures by providing secure, highly available products with platform-specific features. We practice XP, TDD, CI/CD, follow SRE disciplines, and contribute to and maintain several OSS projects.
+In 2023, before ChatGPT could reliably do math, I completed Stanford’s XCS229 Machine Learning course, part of its AI Professional Program. It took me hundreds of hours and covered the fundamentals of machine learning and AI.
 
-I have been an instructor at O'Reilly, reviewed books from Manning Publications, and have spoken at major conferences, such as the largest software conference in Europe and others with thousands of attendees.
+I was an instructor at O’Reilly and reviewed books for Manning Publications. I spoke at major conferences with thousands of attendees, including the largest software conference in Europe and the largest Java conference in America. See the [full list of talks](/about/).
 
-I have done 1:1 mentoring for underrepresented minorities to help them develop their skills and succeed in the industry.
+I did 1:1 mentoring for underrepresented minorities, to help them develop their skills and succeed in the industry.
 
-I worked as an XP consultant on a variety of projects and products, including banking and booking systems and IoT platforms, and was part of the Cloud Foundry OSS team, one of the largest distributed teams that practised eXtreme Programming.
+I worked as an XP consultant on banking systems, booking systems, and IoT platforms. I was also part of the Cloud Foundry OSS team, the largest distributed team that practiced XP.
 
 I was the technical co-founder of several startups:
-* **Duel.fm** — Gamified music discovery platform. Accepted into LaunchHouse accelerator (Ohio). Shut down after pivoting to an unsatisfactory product and facing strong competition.
-* **ProHealth** — Healthcare data security and interoperability platform. Accepted into Bolt accelerator, finalist in multiple startup competitions. Shut down due to customer acquisition challenges before reaching product-market fit.
-* **Loadness** — Performance analytics tools for competitive teams. Achieved profitability but failed to scale effectively.
+* **Duel.fm** - Gamified music discovery platform. Accepted into LaunchHouse accelerator (Ohio). Shut down after pivoting to an unsatisfactory product and facing strong competition.
+* **ProHealth** - Healthcare data security and interoperability platform. Accepted into Bolt accelerator, finalist in multiple startup competitions. Shut down due to customer acquisition challenges before reaching product-market fit.
+* **Loadness** - Performance analytics tools for competitive teams. Achieved profitability but failed to scale effectively.
+
+Now I am on my first career break, to spend more time with my family, finish a pile of books, and tinker with some technologies. I am open to new problems, including ones outside the areas I have worked in. If you are working on a hard problem you care about, or you just want to chat about anything, message me!
 
 Drop me an email: albertoimpl AT gmail.com, find me on Twitter: @albertoimpl or on [GitHub](https://github.com/albertoimpl).
 

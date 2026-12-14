@@ -8,5 +8,6 @@
 {{ end }}
 ## Pages
 
-- [About]({{ .Site.BaseURL }}about/): Full bio, conference history, and contact info
+- [Working with Alberto]({{ .Site.BaseURL }}working-with-alberto/): Experience, how I work, and what I’m open to
+- [Know more about me]({{ .Site.BaseURL }}about/): Full bio, conference history, and contact info
 - [RSS Feed]({{ .Site.BaseURL }}index.xml): Subscribe to new posts

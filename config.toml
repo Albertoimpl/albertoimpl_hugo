@@ -5,7 +5,7 @@ title = "albertoimpl"
 theme = "minimal"
 
 [params]
-    description = "Alberto Ríos Calleja — software engineer writing about distributed systems and engineering practices."
+    description = "Alberto Ríos Calleja — Principal Engineer with more than 15 years building secure products and contributing to open source."
 
 [outputFormats.llmstxt]
   mediaType = "text/plain"
@@ -14,7 +14,18 @@ theme = "minimal"
   notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS", "llmstxt"]
+  home = ["HTML", "RSS", "llmstxt", "MARKDOWN"]
+  page = ["HTML", "MARKDOWN"]
+  section = ["HTML", "RSS", "MARKDOWN"]
+  taxonomy = ["HTML", "RSS", "MARKDOWN"]
+  term = ["HTML", "RSS", "MARKDOWN"]
+
+[outputFormats.MARKDOWN]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+  ugly = true
 
 [markup]
   [markup.goldmark.renderer]
