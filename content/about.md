@@ -1,5 +1,6 @@
 +++
 date = "2015-12-05T15:49:51+01:00"
+lastmod = "2026-12-14"
 draft = false
 title = "About"
 outputs = ["HTML", "MARKDOWN"]
